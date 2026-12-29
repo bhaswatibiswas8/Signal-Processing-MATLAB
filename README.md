@@ -1,9 +1,12 @@
 # Signal Processing MATLAB
 
 > ## **Author : Bhaswati Biswas**
+>
+> 
+Signal processing and time-frequency analysis implementations - covering waveform synthesis, spectrogram and scalogram visualization, cross-correlation signal alignment, bandpass filtering, and spectral peak detection.
 
 
-## Repository Contents
+### Repository Contents
 
 1. **`Signal_Processing.ipynb`** : Comprehensive time-domain and time-frequency signal analysis covering:
    * **Waveform Synthesis & Noise Modeling** : Clean and noisy sinusoidal/square wave generation and statistical noise inspection.
@@ -14,9 +17,6 @@
 
 > ## Tools & Libraries
 
-1. **GNU Octave / MATLAB** (`octave-signal` package for digital filtering, STFT spectrogram, and CWT scalogram)
-2. **Python & Oct2Py** (Jupyter / Google Colab environment integration)
-3. **NumPy & SciPy** (Numerical array processing and signal handling)
-4. **Plotly & Matplotlib** (Interactive time-series exploration and static visualization)
-5.
-Signal processing and time-frequency analysis implementations - covering waveform synthesis, spectrogram and scalogram visualization, cross-correlation signal alignment, bandpass filtering, and spectral peak detection.
+1. **MATLAB**
+2. **Python** 
+3. **NumPy & SciPy**
