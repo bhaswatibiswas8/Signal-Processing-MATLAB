@@ -20,4 +20,3 @@ Signal processing and time-frequency analysis implementations - covering wavefor
 
 1. **MATLAB**
 2. **Python** 
-3. **NumPy & SciPy**
